@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-surface: #fbf9f8;
+  --color-surface-dim: #dbd9d9;
+  --color-surface-bright: #fbf9f8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f3f3;
+  --color-surface-container: #efeded;
+  --color-surface-container-high: #eae8e7;
+  --color-surface-container-highest: #e4e2e2;
+  --color-on-surface: #1b1c1c;
+  --color-on-surface-variant: #414846;
+  --color-inverse-surface: #303030;
+  --color-inverse-on-surface: #f2f0f0;
+  --color-outline: #717976;
+  --color-outline-variant: #c1c8c4;
+  --color-surface-tint: #43655c;
+  --color-primary: #01261f;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1a3c34;
+  --color-on-primary-container: #83a69c;
+  --color-inverse-primary: #aacec3;
+  --color-secondary: #9c4322;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fc8d66;
+  --color-on-secondary-container: #732605;
+  --color-tertiary: #20211e;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #363633;
+  --color-on-tertiary-container: #a09f9a;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #c5eadf;
+  --color-primary-fixed-dim: #aacec3;
+  --color-on-primary-fixed: #00201a;
+  --color-on-primary-fixed-variant: #2b4d44;
+  --color-secondary-fixed: #ffdbcf;
+  --color-secondary-fixed-dim: #ffb59c;
+  --color-on-secondary-fixed: #390c00;
+  --color-on-secondary-fixed-variant: #7d2d0c;
+  --color-tertiary-fixed: #e4e2dd;
+  --color-tertiary-fixed-dim: #c8c6c2;
+  --color-on-tertiary-fixed: #1b1c19;
+  --color-on-tertiary-fixed-variant: #474744;
+  --color-background: #fbf9f8;
+  --color-on-background: #1b1c1c;
+  --color-surface-variant: #e4e2e2;
+
+  /* Typography */
+  --font-serif: "EB Garamond", serif;
+  --font-sans: "Manrope", sans-serif;
+
+  /* Spacing & Sizes */
+  --spacing-container-max: 1280px;
+  --spacing-margin-desktop: 48px;
+  --spacing-margin-mobile: 16px;
+  --spacing-gutter: 24px;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(1, 38, 31, 0.1);
+  }
+}
